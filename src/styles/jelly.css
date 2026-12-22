@@ -1,0 +1,20 @@
+/* ==========================================================================
+   Jelly doodle wrapper
+   ========================================================================== */
+
+.jelly-doodle {
+  position: relative;
+  display: inline-block;
+  aspect-ratio: 1;
+  max-width: 100%;
+  line-height: 0;
+  vertical-align: middle;
+  isolation: isolate;
+}
+
+.jelly-doodle-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}

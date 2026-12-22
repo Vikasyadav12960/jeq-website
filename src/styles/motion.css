@@ -1,0 +1,30 @@
+/* ==========================================================================
+   Scroll motion primitives — progress bar and word-reveal spans
+   ========================================================================== */
+
+.scroll-progress {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  border-radius: 0 999px 999px 0;
+  background: linear-gradient(90deg, #ff7a45 0%, #ff5c7a 52%, #ffcb45 100%);
+  box-shadow: 0 1px 0 rgba(43, 23, 18, 0.08);
+  transform-origin: 0 50%;
+  pointer-events: none;
+  will-change: transform;
+}
+
+/* Words inside RevealWords headings. No overflow clipping: the display face
+   runs tight line-heights, so words rise in the open and nothing gets cut. */
+.rv-word {
+  display: inline-block;
+  transform-origin: 50% 60%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-progress {
+    will-change: auto;
+  }
+}
